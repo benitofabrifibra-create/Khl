@@ -85,7 +85,18 @@ HIFK ha pattinato 23.9 km contro i 23.2 di Jukurit, quasi come nel primo tempo d
 
 **Quarte linee.** Hanno giocato circa 3 minuti in entrambe le squadre: gli allenatori ruotano su tre linee.
 
-## 4. Ragionamento
+## 3c. Aggiornamento live, 24:16 (secondo tempo) — Jukurit 3-0
+
+- 23:21: 3-0 Aaro Chrons (#57, centro della quarta linea), assist Kurri e Jormakka, da 6.6 m.
+- Nei primi 4 minuti del secondo tempo Jukurit ha tentato 4 conclusioni, HIFK nessuna.
+- Jukurit ha 3 gol con 0.56 gol attesi. HIFK è a 0.76 gol attesi in oltre 24 minuti.
+- Varonen ha parato 4 tiri su 7. Nessun cambio di portiere né timeout di HIFK.
+
+Con 3 gol già segnati, l'under 5.5 regge solo se ne arrivano al massimo altri 2 in circa
+36 minuti. La stima passa da circa 60% a circa **50%**: l'under non è più una giocata con
+vantaggio. Con lo svantaggio di tre gol HIFK deve aprirsi, e Jukurit avrà spazio in contropiede.
+
+## 4. Ragionamento (scritto al primo intervallo, sul 2-0)
 
 1. **Per l'over servono altri 4 gol in 40 minuti.** Da 2-0, il 6° gol arriva solo con
    almeno 4 reti tra secondo e terzo tempo (un eventuale 2-2 + overtime fa 5, ancora under).

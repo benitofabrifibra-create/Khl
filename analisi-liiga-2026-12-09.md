@@ -49,6 +49,42 @@ fotogramma:
 Entrambi i gol nascono dalla presenza davanti alla porta, non da azioni di transizione o
 contropiede. Non ho potuto vedere il periodo intero, solo le clip.
 
+## 3b. Tattica del primo tempo (dati di tracking Liiga)
+
+Dati ufficiali di tracking: posizione dei giocatori a ogni tiro, passaggi, chilometri,
+schieramento delle linee. Campo 60×30 m.
+
+**Chi ha il disco.** HIFK ha tentato 21 conclusioni contro 11 e ha tirato 11 volte in porta
+contro 6. Ha avuto più territorio e più disco.
+
+**Da dove tira HIFK.** 13 tentativi su 21 da oltre 15 metri, cioè dalla linea blu e dalle
+punte. Il giocatore con più tentativi è un difensore, Melart. Quando HIFK tira, Jukurit ha in
+media 2 uomini entro 9 metri dalla propria porta. Davanti al portiere HIFK porta in media
+solo mezzo uomo. Le occasioni vere sono state 4, tutte parate da Herpin:
+- Nässen al 0:09, da 4 m;
+- Leschyshyn al 4:18, da 5.6 m;
+- Mäkiaho al 12:42, da 3.5 m;
+- Vanhatalo al 18:42, da 2 m (la più pericolosa del periodo).
+
+**Come difende Jukurit.** Concede il perimetro e protegge il centro. Le linee sono usate in modo
+netto:
+- la linea di Hayhurst, Ford e Tammela parte sempre in zona d'attacco (6 ingaggi offensivi, 0 difensivi);
+- la terza linea di Addamo, Boudon e Olsen fa da linea di contenimento (9 ingaggi in zona difensiva, 0 in attacco);
+- la coppia Ruusu–Sustr è quella di copertura (6 ingaggi in difesa su 7).
+
+**Come attacca Jukurit.** Poco: 11 tentativi e 0.41 gol attesi. Ha segnato con il primo vero
+tiro ravvicinato (Sjödin da 3.6 m) e con il powerplay (Hayhurst da 9.6 m con traffico).
+Varonen ha parato 4 tiri su 6.
+
+**Pressione.** Entrambe pressano alto: circa due terzi dei passaggi di ciascuna squadra sono
+fatti sotto pressione, e la riuscita è simile (83% Jukurit, 82% HIFK).
+
+**Stanchezza di HIFK: per ora non si vede.** Correzione rispetto a quanto scritto prima:
+HIFK ha pattinato 23.9 km contro i 23.2 di Jukurit, quasi come nel primo tempo di ieri
+(24.1 km). Il calo, se arriva, va cercato nel terzo tempo.
+
+**Quarte linee.** Hanno giocato circa 3 minuti in entrambe le squadre: gli allenatori ruotano su tre linee.
+
 ## 4. Ragionamento
 
 1. **Per l'over servono altri 4 gol in 40 minuti.** Da 2-0, il 6° gol arriva solo con
@@ -57,8 +93,8 @@ contropiede. Non ho potuto vedere il periodo intero, solo le clip.
    (2.31 attesi). In casa, avanti di due, accorcerà le rotazioni e chiuderà la zona neutra:
    non ha alcun motivo di aprire la partita.
 3. **HIFK gioca la seconda sera consecutiva.** Ieri in casa contro Sport (3-0), oggi 230 km
-   di trasferta, con lo stesso portiere titolare. Nel terzo tempo le gambe di una squadra
-   stanca producono meno pressione prolungata, proprio quando dovrebbe rimontare.
+   di trasferta, con lo stesso portiere titolare. Nel primo tempo però non si è vista
+   stanchezza (vedi 3b): è un fattore possibile per il terzo tempo, non un dato acquisito.
 4. **Il primo tempo conferma il copione.** 1.17 gol attesi in 20 minuti: poche occasioni
    vere da entrambe le parti, i gol sono arrivati da finalizzazione e powerplay.
 

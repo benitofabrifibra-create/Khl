@@ -129,6 +129,24 @@ Fiducia stimata: **circa 60%**. È l'esito più probabile secondo come stanno gi
     - con un Dortmund così offensivo, ogni ripartenza nerazzurra trova campo, soprattutto sul lato sinistro del Dortmund, rimasto scoperto.
   - Stima: **Under circa 40–45%, Over circa 55–60%**. La pick Under ora è sfavorita.
 
+### Finale — Dortmund 2 – 1 Inter: OVER 2.5, pick sbagliata
+- **Gol:**
+  - Dimarco al 44'51";
+  - Guirassy su rigore al 63'34";
+  - **Beier al 90'+5'**, destro in area su azione manovrata. Beier era uno dei tre cambi offensivi del 60'.
+- **Cosa è successo dopo l'1-1 (dati UEFA, dal 64' alla fine):**
+  - **L'Inter è andata a cercare la vittoria.** Al 64' Chivu ha tolto Thuram e Diouf e ha messo Pio Esposito e Spence. Da lì l'Inter ha fatto 6 tiri, 4 in area, e **2 grandi occasioni**: le uniche della partita. Kobel ha parato due volte.
+  - **Il Dortmund ha assediato.** 13 cross in 30 minuti (1 riuscito) e il 64% di possesso negli ultimi 15 minuti. Il gol è arrivato da un'azione centrale, non da un cross.
+- **Cosa avevo letto bene:**
+  - primo tempo bloccato;
+  - possesso del Dortmund sterile;
+  - blocco dell'Inter solido.
+  - Fino al 64' la partita non aveva prodotto nessuna grande occasione.
+- **Cosa ho sbagliato.** Ho dato troppo peso a quanto poco avevano prodotto le due squadre fino a quel momento, e troppo poco a come il punteggio avrebbe cambiato il loro comportamento.
+  - Sullo 0-1, con un Dortmund in casa che aveva tre attaccanti pronti in panchina, bastava un pareggio per aprire la partita. Ed è arrivato da un episodio, un fallo del portiere, non da un'occasione costruita.
+  - Dopo l'1-1 entrambe hanno giocato per vincere: in 30 minuti sono arrivate più occasioni che nei 64 precedenti.
+- **Lezione,** uguale a quella della Jukurit–HIFK dello stesso giorno: sui risultati in bilico, un Under preso a partita in corso è fragile. Il primo gol che cambia il punteggio cambia anche il comportamento delle squadre, e i dati raccolti fino a quel momento non valgono più.
+
 ## 9. Fonti
 - Formazioni, eventi e statistiche ufficiali UEFA, partita 2049654:
   - formazioni ed eventi: `match.uefa.com/v5/matches/2049654/lineups` ed elenco partite;

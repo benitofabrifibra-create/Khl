@@ -96,6 +96,20 @@ Con 3 gol già segnati, l'under 5.5 regge solo se ne arrivano al massimo altri 2
 36 minuti. La stima passa da circa 60% a circa **50%**: l'under non è più una giocata con
 vantaggio. Con lo svantaggio di tre gol HIFK deve aprirsi, e Jukurit avrà spazio in contropiede.
 
+## 3d. Aggiornamento live, 34:11 — Jukurit 4-0, HIFK cambia portiere
+
+- 33:47: 4-0 Pekka Jormakka (#25), a parità numerica. Secondo gol della quarta linea di Jukurit.
+- HIFK toglie Varonen (7 parate su 11) e mette Severi Auvinen (#70).
+- Secondo tempo fino a qui: Jukurit 15 tentativi e 0.94 gol attesi, 7 tiri da meno di 9 m.
+  HIFK 3 tentativi, 0.04 gol attesi, nessun uomo davanti alla porta.
+- HIFK ha pattinato 14.7 km contro i 15.5 di Jukurit: nel primo tempo correva di più.
+  È il primo segnale concreto di stanchezza dopo la partita di ieri.
+- HIFK ha preso un altro minore (bastone in orizzontale, 30:57).
+
+Con 4 gol segnati, l'under 5.5 regge solo con al massimo 1 altro gol in circa 26 minuti.
+Stima: under circa **45%**, over circa **55%**. Il gioco di HIFK dice under (non crea nulla),
+ma Jukurit continua a produrre occasioni e il risultato largo apre spazi.
+
 ## 4. Ragionamento (scritto al primo intervallo, sul 2-0)
 
 1. **Per l'over servono altri 4 gol in 40 minuti.** Da 2-0, il 6° gol arriva solo con

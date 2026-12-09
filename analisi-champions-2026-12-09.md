@@ -110,7 +110,24 @@ Fiducia stimata: **circa 60%**. È l'esito più probabile secondo come stanno gi
 - Secondo giallo ad Akanji o a Veerman.
 
 ## 8. Aggiornamenti live
-_(in aggiornamento durante il secondo tempo)_
+
+### 64' — Dortmund 1 – 1 Inter (rigore di Guirassy al 63'34")
+- **Prima del rigore il secondo tempo era bloccato.**
+  - In 18 minuti c'era stato un solo tiro, del Dortmund, parato da Martínez. L'Inter non aveva tirato.
+  - L'Inter si era presa il pallone: 56% di possesso negli ultimi 15 minuti, 96 passaggi contro 47.
+- **Al 60' Kovač ha fatto un triplo cambio offensivo.**
+  - Fuori Bensebaini, Chukwuemeka e Nwaneri; dentro Beier, J. Bellingham e Fábio Silva.
+  - Ora il Dortmund gioca con due punte, Guirassy e Fábio Silva, più Beier e Bellingham alle spalle.
+  - A sinistra non c'è più un esterno di ruolo difensivo: Kauã Prates è rimasto in panchina.
+- **Il rigore** è nato da un fallo del portiere **Martínez**, che è stato ammonito. Guirassy ha segnato.
+- **Cosa cambia per la pick.** Si è verificato il rischio principale indicato nella sezione 7: il pareggio prima del 65'. Ora l'Under 2.5 regge solo se non segna più nessuno per circa 30 minuti, recupero compreso.
+- **Valutazione aggiornata, onesta.**
+  - A favore dell'Under: la partita produce pochissimo. Nessuna grande occasione per entrambe in 64 minuti e un solo tiro nel secondo tempo prima del rigore.
+  - A favore dell'Over:
+    - il Dortmund ora è sbilanciato in avanti e ha l'inerzia e lo stadio dalla sua;
+    - l'Inter dovrà decidere se accontentarsi del pari o rispondere con i cambi (Bonny, Esposito, Mkhitaryan, Luis Henrique);
+    - con un Dortmund così offensivo, ogni ripartenza nerazzurra trova campo, soprattutto sul lato sinistro del Dortmund, rimasto scoperto.
+  - Stima: **Under circa 40–45%, Over circa 55–60%**. La pick Under ora è sfavorita.
 
 ## 9. Fonti
 - Formazioni, eventi e statistiche ufficiali UEFA, partita 2049654:

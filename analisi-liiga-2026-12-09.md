@@ -110,6 +110,15 @@ Con 4 gol segnati, l'under 5.5 regge solo con al massimo 1 altro gol in circa 26
 Stima: under circa **45%**, over circa **55%**. Il gioco di HIFK dice under (non crea nulla),
 ma Jukurit continua a produrre occasioni e il risultato largo apre spazi.
 
+## 3e. Aggiornamento live, 43:35 — Jukurit 4-1
+
+- 42:06: penalità a Jukurit. 43:35: 4-1 Vincent Marleau (#43) in powerplay.
+- Terzo tempo fino a qui: Jukurit 1 solo tentativo, da 46 m dalla propria zona. Si è chiusa
+  del tutto. HIFK 4 tentativi, 2 da meno di 9 m, mezzo uomo davanti alla porta: spinge.
+
+Con 5 gol segnati l'under 5.5 passa solo se non si segna più nei circa 16 minuti rimasti.
+Stima: under circa **33%**, over circa **67%**.
+
 ## 4. Ragionamento (scritto al primo intervallo, sul 2-0)
 
 1. **Per l'over servono altri 4 gol in 40 minuti.** Da 2-0, il 6° gol arriva solo con

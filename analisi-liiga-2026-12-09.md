@@ -119,6 +119,22 @@ ma Jukurit continua a produrre occasioni e il risultato largo apre spazi.
 Con 5 gol segnati l'under 5.5 passa solo se non si segna più nei circa 16 minuti rimasti.
 Stima: under circa **33%**, over circa **67%**.
 
+## 3f. Esito: OVER 5.5 — pick sbagliata
+
+- 53:03: 4-2 Daniel Mäkiaho (#71), a parità numerica. Sesto gol: **l'over 5.5 è certo**.
+- La partita era ancora in corso a quel momento; il risultato finale non cambia l'esito della pick.
+
+**Dove ho sbagliato la lettura.**
+1. Ho sopravvalutato la tenuta del punteggio basso. Jukurit ha segnato 4 gol con circa 1.5
+   gol attesi, molto più di quanto creava. Varonen ha parato 7 tiri su 11 prima di essere
+   cambiato, e questo da solo ha fatto saltare il conto.
+2. Ho dato troppo peso alla difesa di Jukurit e troppo poco al momento in cui si sarebbe
+   chiusa. Nel terzo tempo Jukurit ha smesso di attaccare (4 tentativi, quasi tutti da
+   lontano) e ha preso due penalità. HIFK in quel tempo ha prodotto 0.53 gol attesi, più
+   che nei due tempi precedenti messi insieme, e ha segnato in powerplay e a parità numerica.
+3. Il segnale di stanchezza di HIFK nel secondo tempo era vero, ma nel terzo tempo HIFK ha
+   pattinato più di Jukurit (17.2 km contro 14.7): la squadra in svantaggio ha avuto più energia.
+
 ## 4. Ragionamento (scritto al primo intervallo, sul 2-0)
 
 1. **Per l'over servono altri 4 gol in 40 minuti.** Da 2-0, il 6° gol arriva solo con
